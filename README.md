@@ -1,5 +1,7 @@
 # EvalAI Pro — AI-Powered Answer Sheet Evaluator
 
+
+The active product is the local Node.js and SQLite grading workspace. See [setup and grading workflow](docs/PRODUCT.md). The architecture below documents the earlier prototype.
 [![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/Node.js-18+-green.svg)](https://nodejs.org/)
 [![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)](https://www.python.org/)
