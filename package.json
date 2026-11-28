@@ -14,10 +14,15 @@
   },
   "homepage": "https://github.com/your-repo/evalai-pro#readme",
   "scripts": {
-    "build": "next build",
-    "dev": "next dev -p 5000 -H 0.0.0.0",
+    "build": "node --check product/server.mjs && node --check product/grading.mjs && node --check product/app.js",
+    "dev": "node --watch product/server.mjs",
     "lint": "next lint",
-    "start": "next start -p 5000 -H 0.0.0.0"
+    "start": "node product/server.mjs",
+    "legacy:build": "next build",
+    "legacy:dev": "next dev -p 5000 -H 0.0.0.0",
+    "legacy:start": "next start -p 5000 -H 0.0.0.0",
+    "create-admin": "node product/server.mjs create-admin",
+    "test": "node --test product/workflow.test.mjs"
   },
   "dependencies": {
     "@emotion/is-prop-valid": "latest",
